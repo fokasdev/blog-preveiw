@@ -1,0 +1,79 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Figtree", sans-serif;
+    height: 100vh;
+    background-color: #F4D04E;
+    margin: 0;
+}
+
+.blog-card{
+    background-color: #ffff;
+    width: 90%;
+    max-width: 24rem;
+    padding: 1.1rem;
+    border-radius: 1.1rem;
+    box-shadow: 10px 10px 0px;
+    border: 1px solid black;
+}
+
+.learning{
+    background-color: #F4D04E;
+    padding: 0.5rem;
+    width: 4rem;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 0.3rem;
+    font-size: 0.9rem;
+}
+
+
+.blog-card img{
+    width: 100%;
+    border-radius: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+p{
+    color: #111111;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+
+h1{
+    color: #111111;
+    font-size: 2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+h1:hover{
+    color: #F4D04E;
+    transition: 0.3s ease;
+}
+
+.info{
+    color: #6B6B6B;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.profil{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.profil strong{
+    font-weight: 700;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.profil img{
+    width: 2rem;
+    display: block;
+}
